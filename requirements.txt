@@ -15,3 +15,9 @@ pytest==8.3.3
 requests==2.32.5
 tomlkit==0.13.3
 urllib3==2.5.0
+
+# ── Insurance Extraction Pipeline ─────────────────────────────────────────────
+anthropic>=0.92.0          # Claude API with structured outputs & adaptive thinking
+pydantic>=2.0.0            # Typed data models for extracted metadata
+pdfplumber>=0.11.0         # PDF text extraction
+python-dotenv>=1.0.0       # Optional: load .env files

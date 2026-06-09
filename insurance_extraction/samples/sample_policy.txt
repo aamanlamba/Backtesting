@@ -1,0 +1,68 @@
+COMMERCIAL GENERAL LIABILITY POLICY
+DECLARATIONS PAGE
+
+Policy Number:        CGL-2024-00789-TX
+Policy Type:          Commercial General Liability
+Effective Date:       01/01/2024
+Expiration Date:      01/01/2025
+Issue Date:           12/15/2023
+
+INSURER
+Acme Insurance Company
+One Financial Plaza, Suite 1200
+Hartford, CT 06103
+NAIC: 12345
+
+INSURED (Named Insured)
+TechBuild Solutions LLC
+4821 Innovation Drive, Suite 300
+Austin, TX 78701
+Business Type: Limited Liability Company
+
+ADDITIONAL INSURED
+DataCenter Realty Partners
+9900 Capital of Texas Hwy N, Building 2
+Austin, TX 78759
+
+LOSS PAYEE / LIENHOLDER
+First National Business Bank
+701 Brazos Street
+Austin, TX 78701
+
+ISSUING AGENT
+Southwest Commercial Insurance Brokers
+Agent: Maria Gutierrez, CIC
+License No.: 1234567
+2500 W William Cannon Dr, Ste 404
+Austin, TX 78745
+Phone: (512) 555-0142
+Email: mgutierrez@swcib.com
+
+COVERAGE SUMMARY
+-------------------------------------------------
+Coverage                    Limit          Premium
+-------------------------------------------------
+Commercial General Liab.    $1,000,000     $3,420.00
+  Each Occurrence
+  General Aggregate         $2,000,000
+  Products-Completed Ops    $2,000,000
+  Personal & Advert. Injury $1,000,000
+
+Hired & Non-Owned Auto      $1,000,000       $285.00
+  Liability
+
+Umbrella / Excess           $5,000,000       $820.00
+-------------------------------------------------
+TOTAL ANNUAL PREMIUM                       $4,525.00
+Payment Frequency: Annual (paid in full)
+
+PROPERTY INSURED / BUSINESS LOCATION
+4821 Innovation Drive, Suite 300, Austin, TX 78701
+
+POLICY NOTES
+This policy is subject to the terms and conditions set forth in the policy form CGL-001 (01/2020)
+and all applicable endorsements. Claims must be reported to claims@acmeinsurance.com or
+1-800-555-ACME within 48 hours of an occurrence.
+
+Underwriter: James R. Patterson
+Underwriter License: UW-TX-98765
